@@ -19,7 +19,7 @@
 <h2 align="left"><strong>SOBRE MÍ</strong></h2>
 
 <p align="justify" style="line-height: 1.6;">
-  <strong>💻 Tecnico Desarrollador de software | Campuslands Stack</strong><br>
+  <strong>Tecnico Desarrollador de software | Campuslands Stack</strong><br>
   Junior apasionado por la tecnología y la innovación en aplicaciones web, APIs REST y paneles administrativos, con un firme enfoque en el orden, la documentación y la resolución eficiente de problemas reales. Me especializo en construir soluciones digitales alineadas con los estándares del entorno moderno, garantizando siempre una experiencia de usuario fluida y profesional.
 </p>
 
